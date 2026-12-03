@@ -3,7 +3,7 @@ dnl Don't forget to push a corresponding tag when updating any of _CLIENT_VERSIO
 define(_CLIENT_VERSION_MAJOR, 0)
 define(_CLIENT_VERSION_MINOR, 5)
 define(_CLIENT_VERSION_BUILD, 3)
-define(_CLIENT_VERSION_HOTFIX, 1)
+define(_CLIENT_VERSION_HOTFIX, 2)
 dnl Leave _CLIENT_VERSION_HOTFIX empty for regular (non-hotfix) releases:
 dnl m4_join then omits it from the package version and m4_default yields 0.
 define(_CLIENT_VERSION_IS_RELEASE, true)

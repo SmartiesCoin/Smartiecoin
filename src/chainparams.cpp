@@ -260,11 +260,13 @@ public:
         // service bits we want, but we should get them updated to support all service bits wanted by any
         // release ASAP to avoid it where possible.
         vSeeds.clear();
-        vSeeds.emplace_back("207.180.230.125");
-        vSeeds.emplace_back("explorer.smartiecoin.com");
-        vSeeds.emplace_back("rpc.smartiecoin.com");
+        // 207.180.230.125 (legacy VPS) retired Nov 2026; domains below are Cloudflare-proxied,
+        // so keep a DNS-only (grey-cloud) A/AAAA record for smartiecoin.com pointing at a
+        // listening node's real IP for P2P seeding to work.
         vSeeds.emplace_back("smartiecoin.com");
         vSeeds.emplace_back("smartiescoin.com");
+        vSeeds.emplace_back("explorer.smartiecoin.com");
+        vSeeds.emplace_back("rpc.smartiecoin.com");
 
         base58Prefixes[PUBKEY_ADDRESS] = std::vector<unsigned char>(1,63);
         base58Prefixes[SCRIPT_ADDRESS] = std::vector<unsigned char>(1,82);
